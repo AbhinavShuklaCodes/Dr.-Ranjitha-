@@ -405,21 +405,12 @@ body {
   letter-spacing: 0.8px;
 }
 
-.back-doctor-sub {
-  font-size: 8px;
-  font-weight: 700;
-  color: var(--text-subtle);
-  text-transform: uppercase;
-  letter-spacing: 0.8px;
-  margin-bottom: 4px;
-}
-
 .gold-divider {
   width: 32px;
   height: 2px;
   background-color: var(--gold-accent);
   border-radius: 2px;
-  margin: 0 auto;
+  margin: 4px auto 0;
 }
 
 /* Location Cards */
@@ -492,6 +483,37 @@ body {
   padding: 1px 4px;
   border-radius: 4px;
   margin-left: 4px;
+}
+
+/* Website Block */
+.website-block {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.website-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: rgba(12, 35, 64, 0.05);
+  border: 1px solid rgba(197, 155, 81, 0.4);
+  padding: 6px 10px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: transform 0.2s var(--ease-smooth), background-color 0.2s var(--ease-smooth);
+}
+
+.website-link:hover {
+  transform: translateY(-1px);
+  background: rgba(197, 155, 81, 0.15);
+}
+
+.website-text {
+  font-size: 9px;
+  font-weight: 700;
+  color: var(--navy-primary);
+  letter-spacing: 0.2px;
 }
 
 /* Expertise Block */
