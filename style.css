@@ -285,13 +285,13 @@ body {
 .social-links {
   display: flex;
   gap: 16px;
-  margin-top: 18px;
+  margin-top: 14px;
   z-index: 4;
 }
 
 .social-btn {
-  width: 42px;
-  height: 42px;
+  width: 40px;
+  height: 40px;
   border-radius: 50%;
   background: var(--navy-primary);
   color: #FFFFFF;
@@ -309,32 +309,43 @@ body {
   background-color: var(--gold-accent);
 }
 
-/* Qualifications Chips */
-.qualifications-chips {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 5px;
-  padding: 0 20px;
-  margin-top: 16px;
+/* ==========================================================================
+   ✨ QUALIFICATIONS & CREDENTIALS SECTION BLOCK
+   ========================================================================== */
+.credentials-section {
+  width: 100%;
+  padding: 0 16px;
+  margin-top: 12px;
   z-index: 4;
 }
 
-.chip {
-  font-size: 8.5px;
-  font-weight: 700;
-  background: rgba(12, 35, 64, 0.06);
-  color: var(--navy-primary);
-  border: 1px solid rgba(197, 155, 81, 0.3);
-  padding: 3px 8px;
+.credentials-box {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(197, 155, 81, 0.4);
   border-radius: 12px;
+  padding: 7px 10px;
+  font-size: 8px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--navy-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(12, 35, 64, 0.05);
+}
+
+.credentials-box .sep {
+  color: var(--gold-accent);
+  margin: 0 2px;
+  font-weight: 800;
 }
 
 /* Centered Doctor Photo Container */
 .doctor-photo-frame {
   margin-top: auto;
   width: 100%;
-  height: 56%;
+  height: 48%;
   display: flex;
   justify-content: center;
   align-items: flex-end;
